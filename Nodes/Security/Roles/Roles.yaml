@@ -1,0 +1,13 @@
+Name: Roles
+Id: g=168315c4ba704e70bb13e35de715eb03
+Type: RolesCategoryFolder
+Children:
+- Name: Guest
+  Id: g=17dbea6d8b45afbf39fdec9f997d009c
+  Type: ns=1;RoleType
+- Name: Administrator
+  Id: g=9589840ee24c418257d979aee158d55c
+  Type: ns=1;RoleType
+- Name: Supervisor
+  Id: g=8dfd227c40cdf52875e259718ec3dc9b
+  Type: ns=1;RoleType
